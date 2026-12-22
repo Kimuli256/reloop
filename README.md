@@ -2,6 +2,8 @@
 
 A full-stack marketplace for buying and selling pre-loved things: electronics, furniture, fashion, books, sports gear and toys.
 
+> Deployed from the `production` branch (default).
+
 ## Stack
 
 - **Next.js 15 (App Router) + React 19 + TypeScript (strict) + Tailwind CSS**
